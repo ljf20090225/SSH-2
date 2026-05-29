@@ -1,0 +1,8 @@
+{
+  "name": "ServerBox",
+  "description": "A gorgeous Liquid Glass styled SSH Terminal, SFTP Client, and Server Stats Monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
